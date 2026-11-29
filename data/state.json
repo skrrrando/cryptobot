@@ -2,12 +2,6 @@
   "history": {
     "BTCUSD": [
       {
-        "ts": 1794615056.038395,
-        "price": 68375.18,
-        "change_24h": -0.0409,
-        "volume_value": 531991358.83
-      },
-      {
         "ts": 1794640907.974477,
         "price": 67081.04,
         "change_24h": -0.0296,
@@ -288,15 +282,15 @@
         "price": 59164.27,
         "change_24h": -0.01,
         "volume_value": 141528046.06
+      },
+      {
+        "ts": 1795920632.657181,
+        "price": 59284.08,
+        "change_24h": -0.01,
+        "volume_value": 136412925.81
       }
     ],
     "ETHUSD": [
-      {
-        "ts": 1794615056.038395,
-        "price": 1933.15,
-        "change_24h": -0.0407,
-        "volume_value": 229861668.51
-      },
       {
         "ts": 1794640907.974477,
         "price": 1891.84,
@@ -578,15 +572,15 @@
         "price": 1638.73,
         "change_24h": -0.0155,
         "volume_value": 92799976.47
+      },
+      {
+        "ts": 1795920632.657181,
+        "price": 1644.28,
+        "change_24h": -0.0108,
+        "volume_value": 83478827.61
       }
     ],
     "SOLUSD": [
-      {
-        "ts": 1794615056.038395,
-        "price": 78.32,
-        "change_24h": -0.0403,
-        "volume_value": 23188856.69
-      },
       {
         "ts": 1794640907.974477,
         "price": 75.07,
@@ -868,15 +862,15 @@
         "price": 70.09,
         "change_24h": -0.0252,
         "volume_value": 9223777.92
+      },
+      {
+        "ts": 1795920632.657181,
+        "price": 70.39,
+        "change_24h": -0.0169,
+        "volume_value": 7599587.28
       }
     ],
     "XRPUSD": [
-      {
-        "ts": 1794615056.038395,
-        "price": 1.0115,
-        "change_24h": -0.0282,
-        "volume_value": 18004226.13
-      },
       {
         "ts": 1794640907.974477,
         "price": 0.9831,
@@ -1158,15 +1152,15 @@
         "price": 0.9338,
         "change_24h": -0.0148,
         "volume_value": 5281785.44
+      },
+      {
+        "ts": 1795920632.657181,
+        "price": 0.9369,
+        "change_24h": -0.0128,
+        "volume_value": 4989320.22
       }
     ],
     "ADAUSD": [
-      {
-        "ts": 1794615056.038395,
-        "price": 0.16868,
-        "change_24h": -0.0359,
-        "volume_value": 2645612.49
-      },
       {
         "ts": 1794640907.974477,
         "price": 0.16236,
@@ -1448,15 +1442,15 @@
         "price": 0.14415,
         "change_24h": -0.0333,
         "volume_value": 1228537.01
+      },
+      {
+        "ts": 1795920632.657181,
+        "price": 0.14455,
+        "change_24h": -0.0219,
+        "volume_value": 1113095.29
       }
     ],
     "DOGEUSD": [
-      {
-        "ts": 1794615056.038395,
-        "price": 0.064678,
-        "change_24h": -0.0268,
-        "volume_value": 2044328.29
-      },
       {
         "ts": 1794640907.974477,
         "price": 0.062334,
@@ -1738,6 +1732,12 @@
         "price": 0.056272,
         "change_24h": -0.0233,
         "volume_value": 1182066.97
+      },
+      {
+        "ts": 1795920632.657181,
+        "price": 0.056443,
+        "change_24h": -0.0211,
+        "volume_value": 1149559.58
       }
     ],
     "AVAXUSD": [
@@ -29503,22 +29503,6 @@
   ],
   "run_log": [
     {
-      "ts": 1791739345.206797,
-      "n_candidates": 3,
-      "n_alerts": 3,
-      "followups_resolved": [
-        "SUIUSD 7d: -8.4%",
-        "NEARUSD 24h: +8.1%",
-        "ARBUSD 24h: +6.1%"
-      ],
-      "threshold_adjustments": [
-        "green: tabamus 5% madal -> l\u00e4vi t\u00f5stetud 90",
-        "yellow: tabamus 5% madal -> l\u00e4vi t\u00f5stetud 90",
-        "\u26a0\ufe0f DIAGNOSTIKA: screen_score on t\u00f5stetud 3 korda j\u00e4rjest (praegu 78), aga tabamus (5%) ei parane. Viga on t\u00f5en\u00e4oliselt SIGNAALIS endas, mitte l\u00e4vendis - t\u00e4iendav automaatne t\u00f5stmine peatatud. Vaja on strateegiat ennast \u00fcle vaadata.",
-        "T\u00e4is-treening: mudel treeniti nullist uuesti kogu 425 tulemuse peal (150 epohhi, segatud j\u00e4rjekord) - stabiilsemad kaalud kui \u00fckshaaval \u00f5ppides. Treeningt\u00e4psus 70%, suurim muutus 'market_fng' (+0.51 -> +0.46)."
-      ]
-    },
-    {
       "ts": 1791754275.91868,
       "n_candidates": 0,
       "n_alerts": 0,
@@ -31272,6 +31256,13 @@
         "yellow: tabamus 0% madal -> l\u00e4vi t\u00f5stetud 90",
         "\u26a0\ufe0f DIAGNOSTIKA: screen_score on t\u00f5stetud 3 korda j\u00e4rjest (praegu 78), aga tabamus (0%) ei parane. Viga on t\u00f5en\u00e4oliselt SIGNAALIS endas, mitte l\u00e4vendis - t\u00e4iendav automaatne t\u00f5stmine peatatud. Vaja on strateegiat ennast \u00fcle vaadata."
       ]
+    },
+    {
+      "ts": 1795920632.724601,
+      "n_candidates": 0,
+      "n_alerts": 0,
+      "followups_resolved": [],
+      "threshold_adjustments": []
     }
   ],
   "next_id": 489,
@@ -32924,10 +32915,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787554543.867878,
-        "balance": 984.9
-      },
       {
         "ts": 1787558264.736994,
         "balance": 984.9
@@ -34923,6 +34910,10 @@
       {
         "ts": 1795901639.962429,
         "balance": 984.9
+      },
+      {
+        "ts": 1795920632.724553,
+        "balance": 984.9
       }
     ],
     "mode": "paper"
@@ -34934,7 +34925,7 @@
     "consec_failures": 0
   },
   "go_live_alert_sent": false,
-  "go_live_last_progress_day": "2026-11-28",
+  "go_live_last_progress_day": "2026-11-29",
   "funding_arb": {
     "starting_balance": 300.0,
     "balance": 294.87942224283177,
@@ -35176,10 +35167,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787554543.8679,
-        "balance": 221.07
-      },
       {
         "ts": 1787558264.737018,
         "balance": 221.07
@@ -37175,6 +37162,10 @@
       {
         "ts": 1795901639.962469,
         "balance": 294.88
+      },
+      {
+        "ts": 1795920632.724578,
+        "balance": 294.88
       }
     ],
     "next_id": 19
@@ -37433,10 +37424,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787554543.867908,
-        "balance": 290.47
-      },
       {
         "ts": 1787558264.737027,
         "balance": 290.47
@@ -39432,6 +39419,10 @@
       {
         "ts": 1795901639.962476,
         "balance": 290.47
+      },
+      {
+        "ts": 1795920632.724587,
+        "balance": 290.47
       }
     ],
     "next_id": 20
@@ -39442,10 +39433,6 @@
     "open_positions": [],
     "closed_trades": [],
     "balance_history": [
-      {
-        "ts": 1787554543.867917,
-        "balance": 200.0
-      },
       {
         "ts": 1787558264.737034,
         "balance": 200.0
@@ -41440,6 +41427,10 @@
       },
       {
         "ts": 1795901639.962482,
+        "balance": 200.0
+      },
+      {
+        "ts": 1795920632.724596,
         "balance": 200.0
       }
     ],
