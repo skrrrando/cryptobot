@@ -1,111 +1,228 @@
 {
-  "timestamp": "2026-11-30T13:31:43.184310+00:00",
+  "timestamp": "2026-11-30T13:36:37.868949+00:00",
   "candidates": [
     {
-      "id": "solana_APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
-      "timestamp": "2026-11-30T13:30:58.273550+00:00",
+      "id": "solana_DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
+      "timestamp": "2026-11-30T13:35:32.193708+00:00",
       "network": "solana",
-      "name": "SOLBRO / SOL",
-      "address": "APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
-      "base_token_address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
+      "name": "MoonBoy / SPCX",
+      "address": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
+      "base_token_address": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+      "rank": 1,
+      "features": {
+        "rank_velocity": 0,
+        "h1_accel": 0.6210000000000004,
+        "history_len": 20
+      },
+      "security": {
+        "passed": true,
+        "mint_authority_active": false,
+        "freeze_authority_active": false,
+        "top10_pct": 9.5,
+        "has_danger_risk": false,
+        "whale_buyer_pct": 15.4,
+        "holder_count_history": [],
+        "holder_growth_pct": null,
+        "checked_at": 1796045732.3882544
+      },
+      "price_change_pct": {
+        "m5": "-5.979",
+        "m15": "0.066",
+        "m30": "7.272",
+        "h1": "12.89",
+        "h6": "2.168",
+        "h24": "-24.726"
+      },
+      "volume_usd": {
+        "m5": "1944.6076828888",
+        "m15": "3854.8709009114",
+        "m30": "7276.1239230434",
+        "h1": "11888.5099836073",
+        "h6": "45996.5975460841",
+        "h24": "513465.329995347"
+      },
+      "market_cap_usd": 673100.763768727,
+      "transactions_h1": {
+        "buys": 107,
+        "sells": 104,
+        "buyers": 56,
+        "sellers": 62,
+        "unique_traders": 111
+      },
+      "locked_liquidity_percentage": null,
+      "sol_h1": 0.289
+    },
+    {
+      "id": "base_0x5116773e18a9c7bb03ebb961b38678e45e238923",
+      "timestamp": "2026-11-30T13:35:32.193708+00:00",
+      "network": "base",
+      "name": "DRB / WETH 1%",
+      "address": "0x5116773e18a9c7bb03ebb961b38678e45e238923",
+      "base_token_address": "0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2",
+      "rank": 14,
+      "features": {
+        "rank_velocity": 0,
+        "h1_accel": 0.15500000000000003,
+        "history_len": 20
+      },
+      "security": {
+        "passed": true,
+        "is_honeypot": false,
+        "is_mintable": false,
+        "is_blacklisted": false,
+        "owner_creator_pct": 0.0,
+        "buy_tax_pct": 0.0,
+        "sell_tax_pct": 0.0,
+        "honeypot_with_same_creator": false,
+        "holder_count": 133148,
+        "whale_buyer_pct": 57.3,
+        "holder_count_history": [
+          {
+            "ts": 1795966847.6440217,
+            "holder_count": 133153
+          },
+          {
+            "ts": 1795968648.0366402,
+            "holder_count": 133153
+          },
+          {
+            "ts": 1795970744.2478561,
+            "holder_count": 133153
+          },
+          {
+            "ts": 1795997746.1778796,
+            "holder_count": 133151
+          },
+          {
+            "ts": 1796000734.703258,
+            "holder_count": 133149
+          },
+          {
+            "ts": 1796003733.9757962,
+            "holder_count": 133149
+          },
+          {
+            "ts": 1796006443.2999375,
+            "holder_count": 133149
+          },
+          {
+            "ts": 1796008244.9097886,
+            "holder_count": 133150
+          },
+          {
+            "ts": 1796043674.0592015,
+            "holder_count": 133145
+          },
+          {
+            "ts": 1796045736.1963272,
+            "holder_count": 133148
+          }
+        ],
+        "holder_growth_pct": -0.0,
+        "checked_at": 1796045736.1963272
+      },
+      "price_change_pct": {
+        "m5": "0.005",
+        "m15": "0.061",
+        "m30": "0.062",
+        "h1": "0.442",
+        "h6": "0.742",
+        "h24": "-0.527"
+      },
+      "volume_usd": {
+        "m5": "148.8807622006",
+        "m15": "148.9306318695",
+        "m30": "259.5661464523",
+        "h1": "260.6883371155",
+        "h6": "5033.3843073023",
+        "h24": "24203.3480035796"
+      },
+      "market_cap_usd": 8929074.988,
+      "transactions_h1": {
+        "buys": 22,
+        "sells": 0,
+        "buyers": 4,
+        "sellers": 0,
+        "unique_traders": 4
+      },
+      "locked_liquidity_percentage": null,
+      "sol_h1": 0.289
+    },
+    {
+      "id": "eth_0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc",
+      "timestamp": "2026-11-30T13:35:32.193708+00:00",
+      "network": "eth",
+      "name": "Fortnite2 / ETH",
+      "address": "0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc",
+      "base_token_address": "0x500d648ff468178111a40ed71e3263b50eac2d14",
       "rank": 2,
       "features": {
         "rank_velocity": 0,
-        "h1_accel": 10.581,
+        "h1_accel": 15.622,
         "history_len": 20
       },
       "security": {
         "passed": true,
-        "mint_authority_active": false,
-        "freeze_authority_active": false,
-        "top10_pct": 28.8,
-        "has_danger_risk": false,
-        "whale_buyer_pct": 8.6,
-        "holder_count_history": [],
-        "holder_growth_pct": null,
-        "checked_at": 1796044540.227103
+        "is_honeypot": false,
+        "is_mintable": false,
+        "is_blacklisted": false,
+        "owner_creator_pct": 0.0,
+        "buy_tax_pct": 0.0,
+        "sell_tax_pct": 0.0,
+        "honeypot_with_same_creator": false,
+        "holder_count": 264,
+        "whale_buyer_pct": null,
+        "holder_count_history": [
+          {
+            "ts": 1796035250.2220562,
+            "holder_count": 257
+          },
+          {
+            "ts": 1796038540.9540112,
+            "holder_count": 257
+          },
+          {
+            "ts": 1796040362.6140842,
+            "holder_count": 257
+          },
+          {
+            "ts": 1796045761.5990658,
+            "holder_count": 264
+          }
+        ],
+        "holder_growth_pct": 2.7,
+        "checked_at": 1796045761.5990658
       },
       "price_change_pct": {
-        "m5": "4.785",
-        "m15": "1.516",
-        "m30": "6.189",
-        "h1": "7.737",
-        "h6": "28.138",
-        "h24": "220.895"
+        "m5": "2.768",
+        "m15": "5.776",
+        "m30": "11.32",
+        "h1": "12.888",
+        "h6": "228.677",
+        "h24": "67078.862"
       },
       "volume_usd": {
-        "m5": "863.1442927669",
-        "m15": "1688.6892886155",
-        "m30": "4519.6534236093",
-        "h1": "10532.5198167937",
-        "h6": "83697.3316491995",
-        "h24": "1949532.64747089"
+        "m5": "8451.6274809398",
+        "m15": "48936.5902429602",
+        "m30": "101821.806054172",
+        "h1": "188651.035658943",
+        "h6": "1146968.86003894",
+        "h24": "1216215.50046044"
       },
-      "market_cap_usd": 92120.7891499999,
+      "market_cap_usd": 8317721.759,
       "transactions_h1": {
-        "buys": 206,
-        "sells": 155,
-        "buyers": 133,
-        "sellers": 110,
-        "unique_traders": 201
+        "buys": 147,
+        "sells": 31,
+        "buyers": 138,
+        "sellers": 24,
+        "unique_traders": 162
       },
       "locked_liquidity_percentage": null,
-      "sol_h1": 0.559
-    },
-    {
-      "id": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-      "timestamp": "2026-11-30T13:30:58.273550+00:00",
-      "network": "solana",
-      "name": "mihao / SOL",
-      "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-      "base_token_address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-      "rank": 13,
-      "features": {
-        "rank_velocity": 0,
-        "h1_accel": 1.8210000000000002,
-        "history_len": 20
-      },
-      "security": {
-        "passed": true,
-        "mint_authority_active": false,
-        "freeze_authority_active": false,
-        "top10_pct": 27.2,
-        "has_danger_risk": false,
-        "whale_buyer_pct": 25.3,
-        "holder_count_history": [],
-        "holder_growth_pct": null,
-        "checked_at": 1796043934.07307
-      },
-      "price_change_pct": {
-        "m5": "0.016",
-        "m15": "0.368",
-        "m30": "-0.192",
-        "h1": "2.035",
-        "h6": "3.999",
-        "h24": "-10.46"
-      },
-      "volume_usd": {
-        "m5": "230.0276187994",
-        "m15": "1947.9544981549",
-        "m30": "2498.2491301722",
-        "h1": "8754.2247024678",
-        "h6": "96149.1375626222",
-        "h24": "600500.274696625"
-      },
-      "market_cap_usd": 4987321.85039512,
-      "transactions_h1": {
-        "buys": 148,
-        "sells": 99,
-        "buyers": 76,
-        "sellers": 67,
-        "unique_traders": 119
-      },
-      "locked_liquidity_percentage": null,
-      "sol_h1": 0.559
+      "sol_h1": 0.289
     },
     {
       "id": "eth_0x9da454e2798840f8eb5fa9044165dff321a32bb4",
-      "timestamp": "2026-11-30T13:30:58.273550+00:00",
+      "timestamp": "2026-11-30T13:35:32.193708+00:00",
       "network": "eth",
       "name": "zc / WETH",
       "address": "0x9da454e2798840f8eb5fa9044165dff321a32bb4",
@@ -113,7 +230,7 @@
       "rank": 15,
       "features": {
         "rank_velocity": 0,
-        "h1_accel": 17.814,
+        "h1_accel": 17.294999999999998,
         "history_len": 20
       },
       "security": {
@@ -173,22 +290,22 @@
         "checked_at": 1796045467.5659544
       },
       "price_change_pct": {
-        "m5": "6.671",
-        "m15": "6.671",
-        "m30": "6.671",
-        "h1": "1.239",
-        "h6": "7.957",
-        "h24": "-9.198"
+        "m5": "0",
+        "m15": "13.622",
+        "m30": "13.622",
+        "h1": "7.563",
+        "h6": "14.993",
+        "h24": "-1.887"
       },
       "volume_usd": {
-        "m5": "2508.5031113162",
-        "m15": "2508.5031113162",
-        "m30": "2508.5031113162",
-        "h1": "3722.4882717816",
-        "h6": "22192.5572015014",
-        "h24": "65341.3934416213"
+        "m5": "39.343551365",
+        "m15": "2547.8466626812",
+        "m30": "2547.8466626812",
+        "h1": "3745.3337292685",
+        "h6": "22231.9007528664",
+        "h24": "64993.9383445007"
       },
-      "market_cap_usd": 553577.338,
+      "market_cap_usd": 589654.8325,
       "transactions_h1": {
         "buys": 5,
         "sells": 4,
@@ -197,7 +314,7 @@
         "unique_traders": 9
       },
       "locked_liquidity_percentage": null,
-      "sol_h1": 0.559
+      "sol_h1": 0.289
     }
   ]
 }
