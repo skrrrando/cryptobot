@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-02T03:36:15.360782+00:00",
+  "timestamp": "2026-12-02T03:41:26.177593+00:00",
   "candidates": [
     {
       "id": "base_0xaec085e5a5ce8d96a7bdd3eb3a62445d4f6ce703",
-      "timestamp": "2026-12-02T03:35:31.752959+00:00",
+      "timestamp": "2026-12-02T03:40:41.507956+00:00",
       "network": "base",
       "name": "BNKR / WETH 1%",
       "address": "0xaec085e5a5ce8d96a7bdd3eb3a62445d4f6ce703",
       "base_token_address": "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
-      "rank": 13,
+      "rank": 12,
       "features": {
-        "rank_velocity": 0,
-        "h1_accel": 0.0,
+        "rank_velocity": 1,
+        "h1_accel": 0.008000000000000007,
         "history_len": 20
       },
       "security": {
@@ -73,29 +73,125 @@
       "price_change_pct": {
         "m5": "0",
         "m15": "0",
-        "m30": "1.928",
-        "h1": "2.186",
+        "m30": "0",
+        "h1": "2.194",
         "h6": "0.349",
         "h24": "6.15"
       },
       "volume_usd": {
         "m5": "0.0",
         "m15": "0.0",
-        "m30": "29.692632844",
-        "h1": "204.0017076937",
+        "m30": "29.646817398",
+        "h1": "162.2268279106",
         "h6": "19180.2254663917",
         "h24": "99357.5462789667"
       },
       "market_cap_usd": 22061353.65,
       "transactions_h1": {
         "buys": 4,
-        "sells": 3,
+        "sells": 2,
         "buyers": 4,
-        "sellers": 3,
-        "unique_traders": 5
+        "sellers": 2,
+        "unique_traders": 4
       },
       "locked_liquidity_percentage": null,
-      "sol_h1": -0.479
+      "sol_h1": -0.246
+    },
+    {
+      "id": "eth_0x7b0462ffc91785028b67d6411a410661e909fc98e7f8d7657c8fc9f23f45df0a",
+      "timestamp": "2026-12-02T03:40:41.507956+00:00",
+      "network": "eth",
+      "name": "SP / ETH",
+      "address": "0x7b0462ffc91785028b67d6411a410661e909fc98e7f8d7657c8fc9f23f45df0a",
+      "base_token_address": "0x8bb6aa42be6551d9843ce3f4ec5297b6c0d9179c",
+      "rank": 4,
+      "features": {
+        "rank_velocity": 0,
+        "h1_accel": 12.479,
+        "history_len": 20
+      },
+      "security": {
+        "passed": true,
+        "is_honeypot": false,
+        "is_mintable": false,
+        "is_blacklisted": false,
+        "owner_creator_pct": 0.0,
+        "buy_tax_pct": 0.0,
+        "sell_tax_pct": 0.0,
+        "honeypot_with_same_creator": false,
+        "holder_count": 794,
+        "whale_buyer_pct": null,
+        "holder_count_history": [
+          {
+            "ts": 1796154364.087056,
+            "holder_count": 693
+          },
+          {
+            "ts": 1796158541.5556521,
+            "holder_count": 742
+          },
+          {
+            "ts": 1796160371.9447606,
+            "holder_count": 742
+          },
+          {
+            "ts": 1796163648.425099,
+            "holder_count": 772
+          },
+          {
+            "ts": 1796166081.0455885,
+            "holder_count": 772
+          },
+          {
+            "ts": 1796168142.044301,
+            "holder_count": 772
+          },
+          {
+            "ts": 1796170564.1749597,
+            "holder_count": 791
+          },
+          {
+            "ts": 1796172662.503002,
+            "holder_count": 791
+          },
+          {
+            "ts": 1796177451.5303514,
+            "holder_count": 794
+          },
+          {
+            "ts": 1796182851.038493,
+            "holder_count": 794
+          }
+        ],
+        "holder_growth_pct": 14.6,
+        "checked_at": 1796182851.038493
+      },
+      "price_change_pct": {
+        "m5": "2.982",
+        "m15": "6.739",
+        "m30": "12.972",
+        "h1": "8.526",
+        "h6": "200.597",
+        "h24": "11996.881"
+      },
+      "volume_usd": {
+        "m5": "7995.638359515",
+        "m15": "15281.332533234",
+        "m30": "25695.9844489553",
+        "h1": "53503.3179528342",
+        "h6": "302001.952403409",
+        "h24": "502457.882298311"
+      },
+      "market_cap_usd": 3307061.298,
+      "transactions_h1": {
+        "buys": 47,
+        "sells": 16,
+        "buyers": 40,
+        "sellers": 15,
+        "unique_traders": 55
+      },
+      "locked_liquidity_percentage": null,
+      "sol_h1": -0.246
     }
   ]
 }
