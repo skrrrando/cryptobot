@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-02T03:41:26.177593+00:00",
+  "timestamp": "2026-12-02T03:46:23.812143+00:00",
   "candidates": [
     {
       "id": "base_0xaec085e5a5ce8d96a7bdd3eb3a62445d4f6ce703",
-      "timestamp": "2026-12-02T03:40:41.507956+00:00",
+      "timestamp": "2026-12-02T03:45:40.355425+00:00",
       "network": "base",
       "name": "BNKR / WETH 1%",
       "address": "0xaec085e5a5ce8d96a7bdd3eb3a62445d4f6ce703",
       "base_token_address": "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
-      "rank": 12,
+      "rank": 13,
       "features": {
-        "rank_velocity": 1,
+        "rank_velocity": 0,
         "h1_accel": 0.008000000000000007,
         "history_len": 20
       },
@@ -95,11 +95,11 @@
         "unique_traders": 4
       },
       "locked_liquidity_percentage": null,
-      "sol_h1": -0.246
+      "sol_h1": -0.537
     },
     {
       "id": "eth_0x7b0462ffc91785028b67d6411a410661e909fc98e7f8d7657c8fc9f23f45df0a",
-      "timestamp": "2026-12-02T03:40:41.507956+00:00",
+      "timestamp": "2026-12-02T03:45:40.355425+00:00",
       "network": "eth",
       "name": "SP / ETH",
       "address": "0x7b0462ffc91785028b67d6411a410661e909fc98e7f8d7657c8fc9f23f45df0a",
@@ -107,7 +107,7 @@
       "rank": 4,
       "features": {
         "rank_velocity": 0,
-        "h1_accel": 12.479,
+        "h1_accel": 21.153,
         "history_len": 20
       },
       "security": {
@@ -167,31 +167,127 @@
         "checked_at": 1796182851.038493
       },
       "price_change_pct": {
-        "m5": "2.982",
-        "m15": "6.739",
-        "m30": "12.972",
-        "h1": "8.526",
-        "h6": "200.597",
-        "h24": "11996.881"
+        "m5": "2.41",
+        "m15": "9.924",
+        "m30": "14.477",
+        "h1": "20.185",
+        "h6": "190.677",
+        "h24": "12603.083"
       },
       "volume_usd": {
-        "m5": "7995.638359515",
-        "m15": "15281.332533234",
-        "m30": "25695.9844489553",
-        "h1": "53503.3179528342",
-        "h6": "302001.952403409",
-        "h24": "502457.882298311"
+        "m5": "5794.0947895534",
+        "m15": "16453.5622825889",
+        "m30": "27929.4834310795",
+        "h1": "52894.9026333904",
+        "h6": "304065.764747415",
+        "h24": "508251.977087864"
       },
-      "market_cap_usd": 3307061.298,
+      "market_cap_usd": 3472785.828,
       "transactions_h1": {
-        "buys": 47,
+        "buys": 50,
         "sells": 16,
-        "buyers": 40,
+        "buyers": 44,
         "sellers": 15,
-        "unique_traders": 55
+        "unique_traders": 59
       },
       "locked_liquidity_percentage": null,
-      "sol_h1": -0.246
+      "sol_h1": -0.537
+    },
+    {
+      "id": "eth_0xffd41513dff8f09edf8dec08790a1f41c1e6e8ee",
+      "timestamp": "2026-12-02T03:45:40.355425+00:00",
+      "network": "eth",
+      "name": "SNOWMOON / WETH",
+      "address": "0xffd41513dff8f09edf8dec08790a1f41c1e6e8ee",
+      "base_token_address": "0xa314a620827b87a08ec21941ada465066585b5b8",
+      "rank": 11,
+      "features": {
+        "rank_velocity": 0,
+        "h1_accel": 4.427,
+        "history_len": 20
+      },
+      "security": {
+        "passed": true,
+        "is_honeypot": false,
+        "is_mintable": false,
+        "is_blacklisted": false,
+        "owner_creator_pct": 0.0,
+        "buy_tax_pct": 0.0,
+        "sell_tax_pct": 0.0,
+        "honeypot_with_same_creator": false,
+        "holder_count": 3550,
+        "whale_buyer_pct": null,
+        "holder_count_history": [
+          {
+            "ts": 1796151342.0314534,
+            "holder_count": 3520
+          },
+          {
+            "ts": 1796154374.7988474,
+            "holder_count": 3520
+          },
+          {
+            "ts": 1796156763.273485,
+            "holder_count": 3520
+          },
+          {
+            "ts": 1796160942.389189,
+            "holder_count": 3520
+          },
+          {
+            "ts": 1796169053.3883743,
+            "holder_count": 3528
+          },
+          {
+            "ts": 1796171749.0552757,
+            "holder_count": 3528
+          },
+          {
+            "ts": 1796173854.0001285,
+            "holder_count": 3532
+          },
+          {
+            "ts": 1796175661.5768025,
+            "holder_count": 3532
+          },
+          {
+            "ts": 1796178341.1293993,
+            "holder_count": 3532
+          },
+          {
+            "ts": 1796181944.1603723,
+            "holder_count": 3550
+          }
+        ],
+        "holder_growth_pct": 0.9,
+        "checked_at": 1796181944.1603723
+      },
+      "price_change_pct": {
+        "m5": "1.582",
+        "m15": "1.27",
+        "m30": "1.659",
+        "h1": "3.726",
+        "h6": "0.308",
+        "h24": "4.639"
+      },
+      "volume_usd": {
+        "m5": "1640.6152715181",
+        "m15": "5953.0268440083",
+        "m30": "17852.0505094124",
+        "h1": "32721.2745893674",
+        "h6": "153764.992124712",
+        "h24": "374992.469180209"
+      },
+      "market_cap_usd": 2772783.36430034,
+      "transactions_h1": {
+        "buys": 71,
+        "sells": 38,
+        "buyers": 44,
+        "sellers": 17,
+        "unique_traders": 59
+      },
+      "locked_liquidity_percentage": null,
+      "sol_h1": -0.537
     }
   ]
 }
