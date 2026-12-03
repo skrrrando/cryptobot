@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-03T13:21:35.958442+00:00",
+  "timestamp": "2026-12-03T13:26:13.816064+00:00",
   "candidates": [
     {
       "id": "bsc_0x21597370c2b598c4e781bb7368fddeaaabb38789",
-      "timestamp": "2026-12-03T13:20:40.580446+00:00",
+      "timestamp": "2026-12-03T13:25:36.645092+00:00",
       "network": "bsc",
       "name": "QANX / WBNB",
       "address": "0x21597370c2b598c4e781bb7368fddeaaabb38789",
@@ -11,7 +11,7 @@
       "rank": 12,
       "features": {
         "rank_velocity": 0,
-        "h1_accel": 0.8209999999999997,
+        "h1_accel": 7.8660000000000005,
         "history_len": 20
       },
       "security": {
@@ -55,31 +55,91 @@
         "checked_at": 1796303137.1294928
       },
       "price_change_pct": {
-        "m5": "0.374",
-        "m15": "5.4",
-        "m30": "17.206",
-        "h1": "10.318",
-        "h6": "38.307",
+        "m5": "0",
+        "m15": "0.16",
+        "m30": "17.572",
+        "h1": "15.461",
+        "h6": "34.366",
         "h24": "67.269"
       },
       "volume_usd": {
-        "m5": "1335.0389509589",
-        "m15": "17344.9765954583",
-        "m30": "34652.6304068193",
-        "h1": "55031.3269729579",
-        "h6": "437270.917494502",
+        "m5": "0.0",
+        "m15": "4331.5797263214",
+        "m30": "34330.8799622506",
+        "h1": "49675.1162991766",
+        "h6": "434215.447421785",
         "h24": "1510257.79228349"
       },
       "market_cap_usd": 26463904.097,
       "transactions_h1": {
-        "buys": 172,
-        "sells": 130,
-        "buyers": 99,
-        "sellers": 70,
-        "unique_traders": 139
+        "buys": 165,
+        "sells": 114,
+        "buyers": 95,
+        "sellers": 62,
+        "unique_traders": 132
       },
       "locked_liquidity_percentage": null,
-      "sol_h1": 0.628
+      "sol_h1": 0.638
+    },
+    {
+      "id": "eth_0x9c4cc862f51b1ba90485de3502aa058ca4331f32",
+      "timestamp": "2026-12-03T13:25:36.645092+00:00",
+      "network": "eth",
+      "name": "CELL / WETH",
+      "address": "0x9c4cc862f51b1ba90485de3502aa058ca4331f32",
+      "base_token_address": "0x26c8afbbfe1ebaca03c2bb082e69d0476bffe099",
+      "rank": 20,
+      "features": {
+        "rank_velocity": null,
+        "h1_accel": null,
+        "history_len": 1
+      },
+      "security": {
+        "passed": true,
+        "is_honeypot": false,
+        "is_mintable": false,
+        "is_blacklisted": false,
+        "owner_creator_pct": 0.0,
+        "buy_tax_pct": 0.0,
+        "sell_tax_pct": 0.0,
+        "honeypot_with_same_creator": false,
+        "holder_count": 11026,
+        "whale_buyer_pct": null,
+        "holder_count_history": [
+          {
+            "ts": 1796304345.9873095,
+            "holder_count": 11026
+          }
+        ],
+        "holder_growth_pct": null,
+        "checked_at": 1796304345.9873095
+      },
+      "price_change_pct": {
+        "m5": "4.349",
+        "m15": "13.042",
+        "m30": "18.746",
+        "h1": "70.499",
+        "h6": "146.244",
+        "h24": "195.852"
+      },
+      "volume_usd": {
+        "m5": "1501.2347926978",
+        "m15": "5341.9844211494",
+        "m30": "7345.9366015026",
+        "h1": "47609.2307704927",
+        "h6": "105389.958525408",
+        "h24": "116248.979625104"
+      },
+      "market_cap_usd": 3976717.034052,
+      "transactions_h1": {
+        "buys": 64,
+        "sells": 35,
+        "buyers": 38,
+        "sellers": 17,
+        "unique_traders": 54
+      },
+      "locked_liquidity_percentage": null,
+      "sol_h1": 0.638
     }
   ]
 }
