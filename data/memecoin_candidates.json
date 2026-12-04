@@ -1,17 +1,119 @@
 {
-  "timestamp": "2026-12-04T00:51:46.292781+00:00",
+  "timestamp": "2026-12-04T00:57:50.284178+00:00",
   "candidates": [
     {
-      "id": "eth_0xcf6daab95c476106eca715d48de4b13287ffdeaa",
-      "timestamp": "2026-12-04T00:51:02.267810+00:00",
-      "network": "eth",
-      "name": "SHIB / WETH",
-      "address": "0xcf6daab95c476106eca715d48de4b13287ffdeaa",
-      "base_token_address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+      "id": "solana_DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "timestamp": "2026-12-04T00:56:22.229280+00:00",
+      "network": "solana",
+      "name": "FIONA / SOL",
+      "address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
       "rank": 11,
       "features": {
         "rank_velocity": 0,
-        "h1_accel": 0.4039999999999999,
+        "h1_accel": 3.715,
+        "history_len": 20
+      },
+      "security": {
+        "passed": true,
+        "mint_authority_active": false,
+        "freeze_authority_active": false,
+        "top10_pct": 22.9,
+        "has_danger_risk": false,
+        "whale_buyer_pct": 24.5,
+        "holder_count_history": [],
+        "holder_growth_pct": null,
+        "checked_at": 1796345782.4151793
+      },
+      "price_change_pct": {
+        "m5": "0.369",
+        "m15": "1.186",
+        "m30": "3.28",
+        "h1": "3.67",
+        "h6": "9.215",
+        "h24": "6.647"
+      },
+      "volume_usd": {
+        "m5": "304.9179252462",
+        "m15": "2014.2633222664",
+        "m30": "4499.0173517704",
+        "h1": "7488.1747932336",
+        "h6": "76644.5832815884",
+        "h24": "265491.340218056"
+      },
+      "market_cap_usd": 475129.357107682,
+      "transactions_h1": {
+        "buys": 69,
+        "sells": 65,
+        "buyers": 47,
+        "sellers": 57,
+        "unique_traders": 89
+      },
+      "locked_liquidity_percentage": null,
+      "sol_h1": 0.866
+    },
+    {
+      "id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "timestamp": "2026-12-04T00:56:22.229280+00:00",
+      "network": "solana",
+      "name": "SI / NVDAx",
+      "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "rank": 13,
+      "features": {
+        "rank_velocity": 0,
+        "h1_accel": 1.859,
+        "history_len": 20
+      },
+      "security": {
+        "passed": true,
+        "mint_authority_active": false,
+        "freeze_authority_active": false,
+        "top10_pct": 18.3,
+        "has_danger_risk": false,
+        "whale_buyer_pct": 16.8,
+        "holder_count_history": [],
+        "holder_growth_pct": null,
+        "checked_at": 1796345151.4933183
+      },
+      "price_change_pct": {
+        "m5": "0.333",
+        "m15": "1.783",
+        "m30": "2.009",
+        "h1": "7.098",
+        "h6": "5.938",
+        "h24": "-7.425"
+      },
+      "volume_usd": {
+        "m5": "900.8891677053",
+        "m15": "2029.0969563195",
+        "m30": "2457.4505825548",
+        "h1": "4290.6893371835",
+        "h6": "50677.2946347318",
+        "h24": "1038709.61676855"
+      },
+      "market_cap_usd": 18012681.5141171,
+      "transactions_h1": {
+        "buys": 36,
+        "sells": 5,
+        "buyers": 25,
+        "sellers": 2,
+        "unique_traders": 27
+      },
+      "locked_liquidity_percentage": null,
+      "sol_h1": 0.866
+    },
+    {
+      "id": "bsc_0x9485ff32b6b4444c21d5abe4d9a2283d127075a2",
+      "timestamp": "2026-12-04T00:56:22.229280+00:00",
+      "network": "bsc",
+      "name": "quq / USDT 0.01%",
+      "address": "0x9485ff32b6b4444c21d5abe4d9a2283d127075a2",
+      "base_token_address": "0x4fa7c69a7b69f8bc48233024d546bc299d6b03bf",
+      "rank": 19,
+      "features": {
+        "rank_velocity": 0,
+        "h1_accel": 0.591,
         "history_len": 20
       },
       "security": {
@@ -23,79 +125,79 @@
         "buy_tax_pct": 0.0,
         "sell_tax_pct": 0.0,
         "honeypot_with_same_creator": false,
-        "holder_count": 1707378,
+        "holder_count": 55606,
         "whale_buyer_pct": null,
         "holder_count_history": [
           {
-            "ts": 1795661475.9312162,
-            "holder_count": 1709591
+            "ts": 1796264461.3045154,
+            "holder_count": 55606
           },
           {
-            "ts": 1795672896.1342533,
-            "holder_count": 1709533
+            "ts": 1796304687.627535,
+            "holder_count": 55614
           },
           {
-            "ts": 1795702585.68438,
-            "holder_count": 1709594
+            "ts": 1796307648.3113904,
+            "holder_count": 55614
           },
           {
-            "ts": 1795704650.1755128,
-            "holder_count": 1709619
+            "ts": 1796311540.1883292,
+            "holder_count": 55615
           },
           {
-            "ts": 1795717272.8786063,
-            "holder_count": 1709656
+            "ts": 1796314261.7370646,
+            "holder_count": 55610
           },
           {
-            "ts": 1795812062.0231013,
-            "holder_count": 1709947
+            "ts": 1796316350.4427915,
+            "holder_count": 55610
           },
           {
-            "ts": 1795814466.8713617,
-            "holder_count": 1710025
+            "ts": 1796329276.2818387,
+            "holder_count": 55607
           },
           {
-            "ts": 1796325085.5404954,
-            "holder_count": 1707482
+            "ts": 1796331952.4215298,
+            "holder_count": 55605
           },
           {
-            "ts": 1796338254.6821265,
-            "holder_count": 1707448
+            "ts": 1796337659.202401,
+            "holder_count": 55607
           },
           {
-            "ts": 1796344281.0997174,
-            "holder_count": 1707378
+            "ts": 1796345790.3638983,
+            "holder_count": 55606
           }
         ],
-        "holder_growth_pct": -0.1,
-        "checked_at": 1796344281.0997174
+        "holder_growth_pct": 0.0,
+        "checked_at": 1796345790.3638983
       },
       "price_change_pct": {
-        "m5": "-0.032",
-        "m15": "-0.123",
-        "m30": "0.293",
-        "h1": "1.071",
-        "h6": "2.326",
-        "h24": "-2.442"
+        "m5": "0.389",
+        "m15": "0.456",
+        "m30": "0.234",
+        "h1": "0.365",
+        "h6": "0.227",
+        "h24": "0.362"
       },
       "volume_usd": {
-        "m5": "613.0765757848",
-        "m15": "1163.7898951362",
-        "m30": "2118.653306913",
-        "h1": "3044.5350647096",
-        "h6": "23310.9312002326",
-        "h24": "97569.9632235052"
+        "m5": "403855.685362663",
+        "m15": "1061682.52278386",
+        "m30": "2203100.17109183",
+        "h1": "3800381.00177023",
+        "h6": "5651754.76735761",
+        "h24": "83127989.6594633"
       },
-      "market_cap_usd": 2079633431.16449,
+      "market_cap_usd": 1624643.396,
       "transactions_h1": {
-        "buys": 9,
-        "sells": 1,
-        "buyers": 7,
-        "sellers": 1,
-        "unique_traders": 8
+        "buys": 417,
+        "sells": 413,
+        "buyers": 67,
+        "sellers": 64,
+        "unique_traders": 73
       },
       "locked_liquidity_percentage": null,
-      "sol_h1": 0.531
+      "sol_h1": 0.866
     }
   ]
 }
