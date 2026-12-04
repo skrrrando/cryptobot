@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-04T07:51:35.789043+00:00",
+  "timestamp": "2026-12-04T07:56:07.054442+00:00",
   "candidates": [
     {
       "id": "base_0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
-      "timestamp": "2026-12-04T07:50:41.598069+00:00",
+      "timestamp": "2026-12-04T07:55:33.323541+00:00",
       "network": "base",
       "name": "xdp / USDC 0.01%",
       "address": "0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
       "base_token_address": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
       "rank": 1,
       "features": {
-        "rank_velocity": 1,
-        "h1_accel": 0.17300000000000004,
+        "rank_velocity": 0,
+        "h1_accel": 0.556,
         "history_len": 20
       },
       "security": {
@@ -71,31 +71,127 @@
         "checked_at": 1796370645.0597913
       },
       "price_change_pct": {
-        "m5": "0.441",
-        "m15": "1.159",
-        "m30": "0.981",
-        "h1": "1.554",
-        "h6": "1.578",
-        "h24": "-5.078"
+        "m5": "0.799",
+        "m15": "1.431",
+        "m30": "1.921",
+        "h1": "2.395",
+        "h6": "1.714",
+        "h24": "-4.317"
       },
       "volume_usd": {
-        "m5": "586568.440641368",
-        "m15": "1928015.04054404",
-        "m30": "3931889.10930006",
-        "h1": "6479273.8664779",
-        "h6": "14742674.5372194",
-        "h24": "19363289.9933566"
+        "m5": "38855.9188588536",
+        "m15": "1433216.51856074",
+        "m30": "3382264.58105256",
+        "h1": "6235819.50135534",
+        "h6": "14728118.507327",
+        "h24": "19471215.7786502"
       },
-      "market_cap_usd": 11857744.47,
+      "market_cap_usd": 11911548.8,
       "transactions_h1": {
-        "buys": 15229,
-        "sells": 15228,
-        "buyers": 444,
-        "sellers": 456,
-        "unique_traders": 566
+        "buys": 14632,
+        "sells": 14607,
+        "buyers": 465,
+        "sellers": 459,
+        "unique_traders": 586
       },
       "locked_liquidity_percentage": null,
-      "sol_h1": -0.694
+      "sol_h1": -0.972
+    },
+    {
+      "id": "bsc_0xf7b5a9b7ef764606f900c9c1db39afc682049bc4",
+      "timestamp": "2026-12-04T07:55:33.323541+00:00",
+      "network": "bsc",
+      "name": "BTW / USDT 0.3%",
+      "address": "0xf7b5a9b7ef764606f900c9c1db39afc682049bc4",
+      "base_token_address": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
+      "rank": 4,
+      "features": {
+        "rank_velocity": 0,
+        "h1_accel": 0.04899999999999993,
+        "history_len": 20
+      },
+      "security": {
+        "passed": true,
+        "is_honeypot": false,
+        "is_mintable": false,
+        "is_blacklisted": false,
+        "owner_creator_pct": 0.0,
+        "buy_tax_pct": 0.0,
+        "sell_tax_pct": 0.0,
+        "honeypot_with_same_creator": false,
+        "holder_count": 43761,
+        "whale_buyer_pct": null,
+        "holder_count_history": [
+          {
+            "ts": 1796291149.766842,
+            "holder_count": 43822
+          },
+          {
+            "ts": 1796300447.5670164,
+            "holder_count": 43817
+          },
+          {
+            "ts": 1796303749.8085244,
+            "holder_count": 43817
+          },
+          {
+            "ts": 1796305848.261498,
+            "holder_count": 43817
+          },
+          {
+            "ts": 1796307943.1221654,
+            "holder_count": 43803
+          },
+          {
+            "ts": 1796341846.898475,
+            "holder_count": 43784
+          },
+          {
+            "ts": 1796343648.053699,
+            "holder_count": 43784
+          },
+          {
+            "ts": 1796360477.0166152,
+            "holder_count": 43777
+          },
+          {
+            "ts": 1796366464.3087823,
+            "holder_count": 43767
+          },
+          {
+            "ts": 1796369740.2807882,
+            "holder_count": 43761
+          }
+        ],
+        "holder_growth_pct": -0.1,
+        "checked_at": 1796369740.2807882
+      },
+      "price_change_pct": {
+        "m5": "-0.349",
+        "m15": "1.19",
+        "m30": "2.203",
+        "h1": "2.644",
+        "h6": "5.527",
+        "h24": "2.433"
+      },
+      "volume_usd": {
+        "m5": "607.9116529756",
+        "m15": "3621.3839669109",
+        "m30": "5396.7184268514",
+        "h1": "8779.6020516876",
+        "h6": "213646.225347546",
+        "h24": "1093261.77686758"
+      },
+      "market_cap_usd": 2402411544.89181,
+      "transactions_h1": {
+        "buys": 64,
+        "sells": 36,
+        "buyers": 24,
+        "sellers": 23,
+        "unique_traders": 40
+      },
+      "locked_liquidity_percentage": null,
+      "sol_h1": -0.972
     }
   ]
 }
