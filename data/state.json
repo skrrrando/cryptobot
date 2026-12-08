@@ -2,12 +2,6 @@
   "history": {
     "BTCUSD": [
       {
-        "ts": 1795143056.633585,
-        "price": 61599.25,
-        "change_24h": -0.0157,
-        "volume_value": 535341186.97
-      },
-      {
         "ts": 1795172181.236978,
         "price": 61968.18,
         "change_24h": -0.0291,
@@ -288,15 +282,15 @@
         "price": 47562.86,
         "change_24h": -0.0126,
         "volume_value": 234429220.83
+      },
+      {
+        "ts": 1796766398.857493,
+        "price": 47494.18,
+        "change_24h": -0.0002,
+        "volume_value": 289242291.29
       }
     ],
     "ETHUSD": [
-      {
-        "ts": 1795143056.633585,
-        "price": 1731.95,
-        "change_24h": -0.0208,
-        "volume_value": 245537310.14
-      },
       {
         "ts": 1795172181.236978,
         "price": 1754.34,
@@ -578,15 +572,15 @@
         "price": 1444.16,
         "change_24h": -0.04,
         "volume_value": 84554267.92
+      },
+      {
+        "ts": 1796766398.857493,
+        "price": 1434.34,
+        "change_24h": -0.0092,
+        "volume_value": 106205214.56
       }
     ],
     "SOLUSD": [
-      {
-        "ts": 1795143056.633585,
-        "price": 72.04,
-        "change_24h": -0.015,
-        "volume_value": 16909898.26
-      },
       {
         "ts": 1795172181.236978,
         "price": 72.31,
@@ -868,15 +862,15 @@
         "price": 60.12,
         "change_24h": -0.0419,
         "volume_value": 18754770.31
+      },
+      {
+        "ts": 1796766398.857493,
+        "price": 59.96,
+        "change_24h": 0.0132,
+        "volume_value": 15381199.92
       }
     ],
     "XRPUSD": [
-      {
-        "ts": 1795143056.633585,
-        "price": 0.9498,
-        "change_24h": -0.011,
-        "volume_value": 14236264.89
-      },
       {
         "ts": 1795172181.236978,
         "price": 0.9627,
@@ -1158,15 +1152,15 @@
         "price": 0.7925,
         "change_24h": -0.0269,
         "volume_value": 12406013.22
+      },
+      {
+        "ts": 1796766398.857493,
+        "price": 0.7926,
+        "change_24h": 0.0063,
+        "volume_value": 9278778.5
       }
     ],
     "ADAUSD": [
-      {
-        "ts": 1795143056.633585,
-        "price": 0.14826,
-        "change_24h": -0.0148,
-        "volume_value": 1880398.88
-      },
       {
         "ts": 1795172181.236978,
         "price": 0.14891,
@@ -1448,15 +1442,15 @@
         "price": 0.1297,
         "change_24h": -0.0184,
         "volume_value": 1535515.34
+      },
+      {
+        "ts": 1796766398.857493,
+        "price": 0.12899,
+        "change_24h": -0.0101,
+        "volume_value": 1690808.45
       }
     ],
     "DOGEUSD": [
-      {
-        "ts": 1795143056.633585,
-        "price": 0.057024,
-        "change_24h": -0.0238,
-        "volume_value": 1915105.87
-      },
       {
         "ts": 1795172181.236978,
         "price": 0.057275,
@@ -1738,6 +1732,12 @@
         "price": 0.049026,
         "change_24h": -0.0284,
         "volume_value": 1943897.22
+      },
+      {
+        "ts": 1796766398.857493,
+        "price": 0.048833,
+        "change_24h": -0.0022,
+        "volume_value": 2428731.66
       }
     ],
     "AVAXUSD": [
@@ -13281,66 +13281,6 @@
     "screen_score_raise_streak": 3
   },
   "pending_followups": [
-    {
-      "id": 491,
-      "instrument": "ARBUSD",
-      "ts": 1796150460.85049,
-      "score": 62.3,
-      "risk": "yellow",
-      "why": "Momentum 69.6/100 (24h +10.1%), trend kinnitatud k\u00fc\u00fcnaldelt (OLS R\u00b2=0.54, 24\u00d715m punkti / 6h, hind+maht t\u00f5usuteel). alpha +6.0pp \u00fcle BTC-turu (+4.1%) - reaalne oma j\u00f5ud, mitte lihtsalt BTC laine Likviidsus: medium (maht $1,246,648). raamat tasakaalus (imbalance +0.07, spread 0.08%). hype kinnitatud veebist: CoinGecko kogukonna h\u00e4\u00e4letus: 100% positiivne / 0% negatiivne, turu positsioon #74. Mudel (treenitud 488 tulemuse pealt, praegu 65% kaaluga l\u00f5ppskooris) hindab tabamise t\u00f5en\u00e4osuseks 42%.",
-      "price_at_call": 0.118839,
-      "features": {
-        "bias": 1.0,
-        "momentum": 0.696,
-        "trend_bonus": 0.8035714285714286,
-        "liquidity": 0.5,
-        "is_meme": 0.0,
-        "volatility": 0.337,
-        "hype_bonus": 0.7,
-        "alpha": 0.6392,
-        "book_imbalance": 0.5355,
-        "market_fng": 0.12,
-        "onchain_activity": 0.5
-      },
-      "exploration": false,
-      "traded": false,
-      "result_24h": {
-        "price": 0.1187,
-        "return_pct": -0.12,
-        "hit": false
-      },
-      "result_7d": null
-    },
-    {
-      "id": 492,
-      "instrument": "NEARUSD",
-      "ts": 1796150460.85049,
-      "score": 57.3,
-      "risk": "yellow",
-      "why": "Momentum 72.7/100 (24h +12.8%), n\u00f5rk kinnitus k\u00fc\u00fcnaldelt - hind t\u00f5usuteel (R\u00b2=0.34), aga veel ebakindel. alpha +8.7pp \u00fcle BTC-turu (+4.1%) - reaalne oma j\u00f5ud, mitte lihtsalt BTC laine Likviidsus: low (maht $781,995). raamat tasakaalus (imbalance -0.09, spread 0.02%). hype kinnitatud veebist: CoinGecko kogukonna h\u00e4\u00e4letus: 85% positiivne / 15% negatiivne, turu positsioon #21. Mudel (treenitud 488 tulemuse pealt, praegu 65% kaaluga l\u00f5ppskooris) hindab tabamise t\u00f5en\u00e4osuseks 35%.",
-      "price_at_call": 3.3394,
-      "features": {
-        "bias": 1.0,
-        "momentum": 0.727,
-        "trend_bonus": 0.4642857142857143,
-        "liquidity": 0.0,
-        "is_meme": 0.0,
-        "volatility": 0.42833333333333334,
-        "hype_bonus": 0.7,
-        "alpha": 0.7487999999999999,
-        "book_imbalance": 0.4555,
-        "market_fng": 0.12,
-        "onchain_activity": 0.5
-      },
-      "exploration": false,
-      "traded": false,
-      "result_24h": {
-        "price": 3.4194,
-        "return_pct": 2.4,
-        "hit": false
-      },
-      "result_7d": null
-    },
     {
       "id": 493,
       "instrument": "NEARUSD",
@@ -29985,16 +29925,77 @@
         "return_pct": -17.25,
         "hit": false
       }
+    },
+    {
+      "id": 491,
+      "instrument": "ARBUSD",
+      "ts": 1796150460.85049,
+      "score": 62.3,
+      "risk": "yellow",
+      "why": "Momentum 69.6/100 (24h +10.1%), trend kinnitatud k\u00fc\u00fcnaldelt (OLS R\u00b2=0.54, 24\u00d715m punkti / 6h, hind+maht t\u00f5usuteel). alpha +6.0pp \u00fcle BTC-turu (+4.1%) - reaalne oma j\u00f5ud, mitte lihtsalt BTC laine Likviidsus: medium (maht $1,246,648). raamat tasakaalus (imbalance +0.07, spread 0.08%). hype kinnitatud veebist: CoinGecko kogukonna h\u00e4\u00e4letus: 100% positiivne / 0% negatiivne, turu positsioon #74. Mudel (treenitud 488 tulemuse pealt, praegu 65% kaaluga l\u00f5ppskooris) hindab tabamise t\u00f5en\u00e4osuseks 42%.",
+      "price_at_call": 0.118839,
+      "features": {
+        "bias": 1.0,
+        "momentum": 0.696,
+        "trend_bonus": 0.8035714285714286,
+        "liquidity": 0.5,
+        "is_meme": 0.0,
+        "volatility": 0.337,
+        "hype_bonus": 0.7,
+        "alpha": 0.6392,
+        "book_imbalance": 0.5355,
+        "market_fng": 0.12,
+        "onchain_activity": 0.5
+      },
+      "exploration": false,
+      "traded": false,
+      "result_24h": {
+        "price": 0.1187,
+        "return_pct": -0.12,
+        "hit": false
+      },
+      "result_7d": {
+        "price": 0.105102,
+        "return_pct": -11.56,
+        "hit": false
+      }
+    },
+    {
+      "id": 492,
+      "instrument": "NEARUSD",
+      "ts": 1796150460.85049,
+      "score": 57.3,
+      "risk": "yellow",
+      "why": "Momentum 72.7/100 (24h +12.8%), n\u00f5rk kinnitus k\u00fc\u00fcnaldelt - hind t\u00f5usuteel (R\u00b2=0.34), aga veel ebakindel. alpha +8.7pp \u00fcle BTC-turu (+4.1%) - reaalne oma j\u00f5ud, mitte lihtsalt BTC laine Likviidsus: low (maht $781,995). raamat tasakaalus (imbalance -0.09, spread 0.02%). hype kinnitatud veebist: CoinGecko kogukonna h\u00e4\u00e4letus: 85% positiivne / 15% negatiivne, turu positsioon #21. Mudel (treenitud 488 tulemuse pealt, praegu 65% kaaluga l\u00f5ppskooris) hindab tabamise t\u00f5en\u00e4osuseks 35%.",
+      "price_at_call": 3.3394,
+      "features": {
+        "bias": 1.0,
+        "momentum": 0.727,
+        "trend_bonus": 0.4642857142857143,
+        "liquidity": 0.0,
+        "is_meme": 0.0,
+        "volatility": 0.42833333333333334,
+        "hype_bonus": 0.7,
+        "alpha": 0.7487999999999999,
+        "book_imbalance": 0.4555,
+        "market_fng": 0.12,
+        "onchain_activity": 0.5
+      },
+      "exploration": false,
+      "traded": false,
+      "result_24h": {
+        "price": 3.4194,
+        "return_pct": 2.4,
+        "hit": false
+      },
+      "result_7d": {
+        "price": 2.9833,
+        "return_pct": -10.66,
+        "hit": false
+      }
     }
   ],
   "run_log": [
-    {
-      "ts": 1792128529.642731,
-      "n_candidates": 3,
-      "n_alerts": 2,
-      "followups_resolved": [],
-      "threshold_adjustments": []
-    },
     {
       "ts": 1792147557.609677,
       "n_candidates": 3,
@@ -31760,10 +31761,24 @@
         "yellow: tabamus 0% madal -> l\u00e4vi t\u00f5stetud 90",
         "\u26a0\ufe0f DIAGNOSTIKA: screen_score on t\u00f5stetud 3 korda j\u00e4rjest (praegu 78), aga tabamus (0%) ei parane. Viga on t\u00f5en\u00e4oliselt SIGNAALIS endas, mitte l\u00e4vendis - t\u00e4iendav automaatne t\u00f5stmine peatatud. Vaja on strateegiat ennast \u00fcle vaadata."
       ]
+    },
+    {
+      "ts": 1796766398.933821,
+      "n_candidates": 0,
+      "n_alerts": 0,
+      "followups_resolved": [
+        "ARBUSD 7d: -11.6%",
+        "NEARUSD 7d: -10.7%"
+      ],
+      "threshold_adjustments": [
+        "green: tabamus 0% madal -> l\u00e4vi t\u00f5stetud 90",
+        "yellow: tabamus 0% madal -> l\u00e4vi t\u00f5stetud 90",
+        "\u26a0\ufe0f DIAGNOSTIKA: screen_score on t\u00f5stetud 3 korda j\u00e4rjest (praegu 78), aga tabamus (0%) ei parane. Viga on t\u00f5en\u00e4oliselt SIGNAALIS endas, mitte l\u00e4vendis - t\u00e4iendav automaatne t\u00f5stmine peatatud. Vaja on strateegiat ennast \u00fcle vaadata."
+      ]
     }
   ],
   "next_id": 504,
-  "adjustment_checkpoint": 490,
+  "adjustment_checkpoint": 492,
   "model": {
     "weights": {
       "bias": -1.669052097239967,
@@ -33412,10 +33427,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787632650.893741,
-        "balance": 984.9
-      },
       {
         "ts": 1787635831.411259,
         "balance": 984.9
@@ -35411,6 +35422,10 @@
       {
         "ts": 1796723735.875834,
         "balance": 984.9
+      },
+      {
+        "ts": 1796766398.933732,
+        "balance": 984.9
       }
     ],
     "mode": "paper"
@@ -35664,10 +35679,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787632650.893766,
-        "balance": 221.07
-      },
       {
         "ts": 1787635831.411289,
         "balance": 221.07
@@ -37663,6 +37674,10 @@
       {
         "ts": 1796723735.875881,
         "balance": 294.88
+      },
+      {
+        "ts": 1796766398.933791,
+        "balance": 294.88
       }
     ],
     "next_id": 19
@@ -37921,10 +37936,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787632650.893776,
-        "balance": 290.47
-      },
       {
         "ts": 1787635831.411301,
         "balance": 290.47
@@ -39920,6 +39931,10 @@
       {
         "ts": 1796723735.87589,
         "balance": 290.47
+      },
+      {
+        "ts": 1796766398.933802,
+        "balance": 290.47
       }
     ],
     "next_id": 20
@@ -39930,10 +39945,6 @@
     "open_positions": [],
     "closed_trades": [],
     "balance_history": [
-      {
-        "ts": 1787632650.893784,
-        "balance": 200.0
-      },
       {
         "ts": 1787635831.411312,
         "balance": 200.0
@@ -41928,6 +41939,10 @@
       },
       {
         "ts": 1796723735.875897,
+        "balance": 200.0
+      },
+      {
+        "ts": 1796766398.933814,
         "balance": 200.0
       }
     ],
