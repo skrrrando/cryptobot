@@ -2,12 +2,6 @@
   "history": {
     "BTCUSD": [
       {
-        "ts": 1796003524.495546,
-        "price": 60027.98,
-        "change_24h": 0.014,
-        "volume_value": 336808611.19
-      },
-      {
         "ts": 1796036800.291923,
         "price": 59593.3,
         "change_24h": 0.0147,
@@ -288,15 +282,15 @@
         "price": 46425.56,
         "change_24h": -0.0162,
         "volume_value": 164082770.66
+      },
+      {
+        "ts": 1797775534.826641,
+        "price": 46498.93,
+        "change_24h": -0.0166,
+        "volume_value": 172509405.82
       }
     ],
     "ETHUSD": [
-      {
-        "ts": 1796003524.495546,
-        "price": 1656.86,
-        "change_24h": 0.0097,
-        "volume_value": 137298668.17
-      },
       {
         "ts": 1796036800.291923,
         "price": 1662.52,
@@ -578,15 +572,15 @@
         "price": 1543.85,
         "change_24h": -0.0161,
         "volume_value": 47168388.53
+      },
+      {
+        "ts": 1797775534.826641,
+        "price": 1538.58,
+        "change_24h": -0.0175,
+        "volume_value": 50195316.18
       }
     ],
     "SOLUSD": [
-      {
-        "ts": 1796003524.495546,
-        "price": 71.43,
-        "change_24h": 0.0148,
-        "volume_value": 12190221.26
-      },
       {
         "ts": 1796036800.291923,
         "price": 71.47,
@@ -868,15 +862,15 @@
         "price": 59.61,
         "change_24h": -0.0086,
         "volume_value": 7683101.83
+      },
+      {
+        "ts": 1797775534.826641,
+        "price": 60.33,
+        "change_24h": -0.0002,
+        "volume_value": 8386917.34
       }
     ],
     "XRPUSD": [
-      {
-        "ts": 1796003524.495546,
-        "price": 0.9366,
-        "change_24h": -0.0006,
-        "volume_value": 8231867.56
-      },
       {
         "ts": 1796036800.291923,
         "price": 0.9404,
@@ -1158,15 +1152,15 @@
         "price": 0.7815,
         "change_24h": -0.0156,
         "volume_value": 4397304.81
+      },
+      {
+        "ts": 1797775534.826641,
+        "price": 0.7853,
+        "change_24h": -0.0131,
+        "volume_value": 4372485.33
       }
     ],
     "ADAUSD": [
-      {
-        "ts": 1796003524.495546,
-        "price": 0.14399,
-        "change_24h": -0.0059,
-        "volume_value": 1699256.17
-      },
       {
         "ts": 1796036800.291923,
         "price": 0.14442,
@@ -1448,15 +1442,15 @@
         "price": 0.13186,
         "change_24h": -0.0248,
         "volume_value": 708271.95
+      },
+      {
+        "ts": 1797775534.826641,
+        "price": 0.13291,
+        "change_24h": -0.0079,
+        "volume_value": 666196.92
       }
     ],
     "DOGEUSD": [
-      {
-        "ts": 1796003524.495546,
-        "price": 0.057375,
-        "change_24h": 0.0162,
-        "volume_value": 1875717.23
-      },
       {
         "ts": 1796036800.291923,
         "price": 0.058205,
@@ -1738,6 +1732,12 @@
         "price": 0.049637,
         "change_24h": -0.0042,
         "volume_value": 715636.09
+      },
+      {
+        "ts": 1797775534.826641,
+        "price": 0.049859,
+        "change_24h": -0.0045,
+        "volume_value": 778181.02
       }
     ],
     "AVAXUSD": [
@@ -3772,12 +3772,6 @@
     ],
     "ARBUSD": [
       {
-        "ts": 1795636003.445251,
-        "price": 0.111074,
-        "change_24h": 0.006,
-        "volume_value": 1034866.99
-      },
-      {
         "ts": 1795660788.255991,
         "price": 0.114321,
         "change_24h": 0.0534,
@@ -4058,6 +4052,12 @@
         "price": 0.113056,
         "change_24h": 0.0116,
         "volume_value": 666525.93
+      },
+      {
+        "ts": 1797775534.826641,
+        "price": 0.114487,
+        "change_24h": 0.0363,
+        "volume_value": 804242.6
       }
     ],
     "OPUSD": [
@@ -13724,7 +13724,11 @@
       },
       "exploration": false,
       "traded": false,
-      "result_24h": null,
+      "result_24h": {
+        "price": 43.317,
+        "return_pct": -0.33,
+        "hit": false
+      },
       "result_7d": null
     },
     {
@@ -13750,7 +13754,11 @@
       },
       "exploration": false,
       "traded": false,
-      "result_24h": null,
+      "result_24h": {
+        "price": 60.33,
+        "return_pct": 0.18,
+        "hit": false
+      },
       "result_7d": null
     },
     {
@@ -13776,7 +13784,11 @@
       },
       "exploration": false,
       "traded": false,
-      "result_24h": null,
+      "result_24h": {
+        "price": 0.7853,
+        "return_pct": -1.44,
+        "hit": false
+      },
       "result_7d": null
     },
     {
@@ -30565,13 +30577,6 @@
   ],
   "run_log": [
     {
-      "ts": 1792566347.849194,
-      "n_candidates": 0,
-      "n_alerts": 0,
-      "followups_resolved": [],
-      "threshold_adjustments": []
-    },
-    {
       "ts": 1792589275.111841,
       "n_candidates": 0,
       "n_alerts": 0,
@@ -32334,25 +32339,36 @@
         "BTCUSD 24h: -1.1%"
       ],
       "threshold_adjustments": []
+    },
+    {
+      "ts": 1797775534.881228,
+      "n_candidates": 0,
+      "n_alerts": 0,
+      "followups_resolved": [
+        "LTCUSD 24h: -0.3%",
+        "SOLUSD 24h: +0.2%",
+        "XRPUSD 24h: -1.4%"
+      ],
+      "threshold_adjustments": []
     }
   ],
   "next_id": 522,
   "adjustment_checkpoint": 503,
   "model": {
     "weights": {
-      "bias": -1.6082215393568844,
-      "momentum": 0.24611531704077436,
-      "trend_bonus": 0.5525951794444338,
-      "liquidity": -0.011938459400206273,
-      "is_meme": -0.3850703308708663,
-      "volatility": 0.4273523514324328,
-      "hype_bonus": 0.15355067385680785,
-      "alpha": -0.42449679319868017,
-      "book_imbalance": 0.3016598241585045,
-      "market_fng": 0.7303235423781506,
-      "onchain_activity": -0.2406086621824288
+      "bias": -1.6283110900244548,
+      "momentum": 0.2322311519094635,
+      "trend_bonus": 0.537108162401046,
+      "liquidity": -0.021397423739147204,
+      "is_meme": -0.38465460461090456,
+      "volatility": 0.42182144867941823,
+      "hype_bonus": 0.1393275329860921,
+      "alpha": -0.4333752117978624,
+      "book_imbalance": 0.29264007630983296,
+      "market_fng": 0.7271252427247378,
+      "onchain_activity": -0.2503898739620426
     },
-    "n_updates": 517,
+    "n_updates": 520,
     "learning_log": [
       {
         "ts": 1789840072.545008,
@@ -33986,10 +34002,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787752443.136106,
-        "balance": 984.9
-      },
       {
         "ts": 1787755406.202662,
         "balance": 984.9
@@ -35985,6 +35997,10 @@
       {
         "ts": 1797752295.70143,
         "balance": 984.9
+      },
+      {
+        "ts": 1797775534.881194,
+        "balance": 984.9
       }
     ],
     "mode": "paper"
@@ -36238,10 +36254,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787752443.136154,
-        "balance": 294.88
-      },
       {
         "ts": 1787755406.202687,
         "balance": 294.88
@@ -38237,6 +38249,10 @@
       {
         "ts": 1797752295.701447,
         "balance": 294.88
+      },
+      {
+        "ts": 1797775534.88121,
+        "balance": 294.88
       }
     ],
     "next_id": 19
@@ -38495,10 +38511,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1787752443.136162,
-        "balance": 290.47
-      },
       {
         "ts": 1787755406.202696,
         "balance": 290.47
@@ -40494,6 +40506,10 @@
       {
         "ts": 1797752295.701454,
         "balance": 290.47
+      },
+      {
+        "ts": 1797775534.881217,
+        "balance": 290.47
       }
     ],
     "next_id": 20
@@ -40504,10 +40520,6 @@
     "open_positions": [],
     "closed_trades": [],
     "balance_history": [
-      {
-        "ts": 1787752443.13617,
-        "balance": 200.0
-      },
       {
         "ts": 1787755406.202705,
         "balance": 200.0
@@ -42502,6 +42514,10 @@
       },
       {
         "ts": 1797752295.701461,
+        "balance": 200.0
+      },
+      {
+        "ts": 1797775534.881224,
         "balance": 200.0
       }
     ],
