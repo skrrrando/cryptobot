@@ -2,12 +2,6 @@
   "history": {
     "BTCUSD": [
       {
-        "ts": 1797077385.88332,
-        "price": 47659.05,
-        "change_24h": 0.0168,
-        "volume_value": 180313093.96
-      },
-      {
         "ts": 1797138252.777487,
         "price": 48467.79,
         "change_24h": 0.0183,
@@ -288,15 +282,15 @@
         "price": 49267.6,
         "change_24h": -0.0198,
         "volume_value": 235238727.99
+      },
+      {
+        "ts": 1798305681.108255,
+        "price": 49379.03,
+        "change_24h": -0.0008,
+        "volume_value": 183429303.39
       }
     ],
     "ETHUSD": [
-      {
-        "ts": 1797077385.88332,
-        "price": 1463.96,
-        "change_24h": 0.0049,
-        "volume_value": 70622587.48
-      },
       {
         "ts": 1797138252.777487,
         "price": 1487.36,
@@ -578,15 +572,15 @@
         "price": 1572.5,
         "change_24h": -0.0229,
         "volume_value": 47101111.08
+      },
+      {
+        "ts": 1798305681.108255,
+        "price": 1577.16,
+        "change_24h": 0.0045,
+        "volume_value": 37527918.98
       }
     ],
     "SOLUSD": [
-      {
-        "ts": 1797077385.88332,
-        "price": 58.01,
-        "change_24h": 0.0087,
-        "volume_value": 10761918.13
-      },
       {
         "ts": 1797138252.777487,
         "price": 58.45,
@@ -868,15 +862,15 @@
         "price": 60.0,
         "change_24h": -0.0366,
         "volume_value": 5771371.81
+      },
+      {
+        "ts": 1798305681.108255,
+        "price": 60.11,
+        "change_24h": -0.0115,
+        "volume_value": 4707827.44
       }
     ],
     "XRPUSD": [
-      {
-        "ts": 1797077385.88332,
-        "price": 0.7822,
-        "change_24h": 0.0019,
-        "volume_value": 5359037.52
-      },
       {
         "ts": 1797138252.777487,
         "price": 0.7921,
@@ -1158,15 +1152,15 @@
         "price": 0.8042,
         "change_24h": -0.027,
         "volume_value": 4383698.89
+      },
+      {
+        "ts": 1798305681.108255,
+        "price": 0.8031,
+        "change_24h": -0.0089,
+        "volume_value": 3180343.93
       }
     ],
     "ADAUSD": [
-      {
-        "ts": 1797077385.88332,
-        "price": 0.12523,
-        "change_24h": -0.0023,
-        "volume_value": 1082305.51
-      },
       {
         "ts": 1797138252.777487,
         "price": 0.12549,
@@ -1448,15 +1442,15 @@
         "price": 0.12709,
         "change_24h": -0.0409,
         "volume_value": 1121650.36
+      },
+      {
+        "ts": 1798305681.108255,
+        "price": 0.1273,
+        "change_24h": -0.0166,
+        "volume_value": 952141.28
       }
     ],
     "DOGEUSD": [
-      {
-        "ts": 1796966450.836583,
-        "price": 0.047296,
-        "change_24h": -0.0291,
-        "volume_value": 1224520.03
-      },
       {
         "ts": 1797029693.320139,
         "price": 0.04723,
@@ -1738,6 +1732,12 @@
         "price": 0.049279,
         "change_24h": -0.0323,
         "volume_value": 809101.19
+      },
+      {
+        "ts": 1798305681.108255,
+        "price": 0.049279,
+        "change_24h": -0.0129,
+        "volume_value": 667952.29
       }
     ],
     "AVAXUSD": [
@@ -13484,7 +13484,11 @@
       },
       "exploration": false,
       "traded": false,
-      "result_24h": null,
+      "result_24h": {
+        "price": 0.8031,
+        "return_pct": -3.16,
+        "hit": false
+      },
       "result_7d": null
     },
     {
@@ -13510,7 +13514,11 @@
       },
       "exploration": true,
       "traded": false,
-      "result_24h": null,
+      "result_24h": {
+        "price": 1577.16,
+        "return_pct": -2.0,
+        "hit": false
+      },
       "result_7d": null
     }
   ],
@@ -30851,13 +30859,6 @@
   ],
   "run_log": [
     {
-      "ts": 1792939797.696085,
-      "n_candidates": 0,
-      "n_alerts": 0,
-      "followups_resolved": [],
-      "threshold_adjustments": []
-    },
-    {
       "ts": 1792951775.581368,
       "n_candidates": 2,
       "n_alerts": 2,
@@ -32641,30 +32642,36 @@
         "yellow: tabamus 6% madal -> l\u00e4vi t\u00f5stetud 90",
         "\u26a0\ufe0f DIAGNOSTIKA: screen_score on t\u00f5stetud 3 korda j\u00e4rjest (praegu 78), aga tabamus (5%) ei parane. Viga on t\u00f5en\u00e4oliselt SIGNAALIS endas, mitte l\u00e4vendis - t\u00e4iendav automaatne t\u00f5stmine peatatud. Vaja on strateegiat ennast \u00fcle vaadata."
       ]
+    },
+    {
+      "ts": 1798305681.181584,
+      "n_candidates": 0,
+      "n_alerts": 0,
+      "followups_resolved": [
+        "XRPUSD 24h: -3.2%",
+        "ETHUSD 24h: -2.0%"
+      ],
+      "threshold_adjustments": []
     }
   ],
   "next_id": 529,
   "adjustment_checkpoint": 520,
   "model": {
     "weights": {
-      "bias": -1.482145911432465,
-      "momentum": 0.3407752826284146,
-      "trend_bonus": 0.67417331607834,
-      "liquidity": 0.06050387284591671,
-      "is_meme": -0.3823686539585008,
-      "volatility": 0.45039964506204505,
-      "hype_bonus": 0.23539288352379728,
-      "alpha": -0.30864910093396436,
-      "book_imbalance": 0.34789949766864625,
-      "market_fng": 0.8508898103403004,
-      "onchain_activity": -0.1944926488465237
+      "bias": -1.5164988469175094,
+      "momentum": 0.319526032153004,
+      "trend_bonus": 0.6419955461580609,
+      "liquidity": 0.026086449033335058,
+      "is_meme": -0.3818954832743332,
+      "volatility": 0.4448203294727276,
+      "hype_bonus": 0.2110618049551194,
+      "alpha": -0.32208239705793884,
+      "book_imbalance": 0.33150685748080305,
+      "market_fng": 0.8446854748313509,
+      "onchain_activity": -0.2114232455148786
     },
-    "n_updates": 526,
+    "n_updates": 528,
     "learning_log": [
-      {
-        "ts": 1789840072.545089,
-        "text": "Tulemus (ei tabanud, ennustus oli 82%) muutis kaalu 'bias' n\u00f5rgemmaks (-1.12 -> -1.15)."
-      },
       {
         "ts": 1789840072.545107,
         "text": "Tulemus (ei tabanud, ennustus oli 88%) muutis kaalu 'liquidity' n\u00f5rgemmaks (0.54 -> 0.52)."
@@ -32980,6 +32987,10 @@
       {
         "ts": 1798199862.134912,
         "text": "Tulemus (tabas, ennustus oli 31%) muutis kaalu 'bias' tugevammaks (-1.55 -> -1.48)."
+      },
+      {
+        "ts": 1798305681.181347,
+        "text": "Tulemus (ei tabanud, ennustus oli 43%) muutis kaalu 'liquidity' n\u00f5rgemmaks (0.06 -> 0.04)."
       }
     ],
     "last_full_retrain_n": 525
@@ -34293,10 +34304,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1788215399.64604,
-        "balance": 984.9
-      },
       {
         "ts": 1788226809.138709,
         "balance": 984.9
@@ -36292,6 +36299,10 @@
       {
         "ts": 1798284444.507744,
         "balance": 984.9
+      },
+      {
+        "ts": 1798305681.181539,
+        "balance": 984.9
       }
     ],
     "mode": "paper"
@@ -36545,10 +36556,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1788215399.646066,
-        "balance": 294.88
-      },
       {
         "ts": 1788226809.138757,
         "balance": 294.88
@@ -38544,6 +38551,10 @@
       {
         "ts": 1798284444.507788,
         "balance": 294.88
+      },
+      {
+        "ts": 1798305681.181563,
+        "balance": 294.88
       }
     ],
     "next_id": 19
@@ -38802,10 +38813,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1788215399.646076,
-        "balance": 290.47
-      },
       {
         "ts": 1788226809.138767,
         "balance": 290.47
@@ -40801,6 +40808,10 @@
       {
         "ts": 1798284444.507797,
         "balance": 290.47
+      },
+      {
+        "ts": 1798305681.181572,
+        "balance": 290.47
       }
     ],
     "next_id": 20
@@ -40811,10 +40822,6 @@
     "open_positions": [],
     "closed_trades": [],
     "balance_history": [
-      {
-        "ts": 1788215399.646086,
-        "balance": 200.0
-      },
       {
         "ts": 1788226809.138776,
         "balance": 200.0
@@ -42809,6 +42816,10 @@
       },
       {
         "ts": 1798284444.507804,
+        "balance": 200.0
+      },
+      {
+        "ts": 1798305681.181579,
         "balance": 200.0
       }
     ],
