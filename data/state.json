@@ -2,12 +2,6 @@
   "history": {
     "BTCUSD": [
       {
-        "ts": 1797604932.490017,
-        "price": 44474.08,
-        "change_24h": -0.0168,
-        "volume_value": 293495022.49
-      },
-      {
         "ts": 1797622209.031678,
         "price": 45735.11,
         "change_24h": -0.0033,
@@ -288,15 +282,15 @@
         "price": 48547.0,
         "change_24h": -0.004,
         "volume_value": 226500681.02
+      },
+      {
+        "ts": 1798645637.076184,
+        "price": 48712.11,
+        "change_24h": 0.0131,
+        "volume_value": 220431828.92
       }
     ],
     "ETHUSD": [
-      {
-        "ts": 1797604932.490017,
-        "price": 1442.38,
-        "change_24h": 0.0005,
-        "volume_value": 91344071.24
-      },
       {
         "ts": 1797622209.031678,
         "price": 1498.06,
@@ -578,15 +572,15 @@
         "price": 1570.59,
         "change_24h": 0.0041,
         "volume_value": 47312758.78
+      },
+      {
+        "ts": 1798645637.076184,
+        "price": 1572.02,
+        "change_24h": 0.0214,
+        "volume_value": 45436931.6
       }
     ],
     "SOLUSD": [
-      {
-        "ts": 1797604932.490017,
-        "price": 55.24,
-        "change_24h": -0.027,
-        "volume_value": 9197050.9
-      },
       {
         "ts": 1797622209.031678,
         "price": 57.75,
@@ -868,15 +862,15 @@
         "price": 59.97,
         "change_24h": 0.0003,
         "volume_value": 6291321.97
+      },
+      {
+        "ts": 1798645637.076184,
+        "price": 59.79,
+        "change_24h": 0.0069,
+        "volume_value": 6453716.72
       }
     ],
     "XRPUSD": [
-      {
-        "ts": 1797604932.490017,
-        "price": 0.7544,
-        "change_24h": -0.0046,
-        "volume_value": 8119002.17
-      },
       {
         "ts": 1797622209.031678,
         "price": 0.7713,
@@ -1158,15 +1152,15 @@
         "price": 0.7545,
         "change_24h": -0.0106,
         "volume_value": 5206069.94
+      },
+      {
+        "ts": 1798645637.076184,
+        "price": 0.7482,
+        "change_24h": 0.0004,
+        "volume_value": 5107424.95
       }
     ],
     "ADAUSD": [
-      {
-        "ts": 1797579986.996393,
-        "price": 0.12747,
-        "change_24h": 0.0216,
-        "volume_value": 1531897.81
-      },
       {
         "ts": 1797604932.490017,
         "price": 0.1264,
@@ -1448,15 +1442,15 @@
         "price": 0.12402,
         "change_24h": 0.0019,
         "volume_value": 1250475.86
+      },
+      {
+        "ts": 1798645637.076184,
+        "price": 0.12427,
+        "change_24h": 0.0176,
+        "volume_value": 1076953.03
       }
     ],
     "DOGEUSD": [
-      {
-        "ts": 1797504418.813872,
-        "price": 0.045732,
-        "change_24h": 0.0523,
-        "volume_value": 1464612.3
-      },
       {
         "ts": 1797527087.749348,
         "price": 0.047308,
@@ -1738,6 +1732,12 @@
         "price": 0.046512,
         "change_24h": -0.0155,
         "volume_value": 682586.71
+      },
+      {
+        "ts": 1798645637.076184,
+        "price": 0.046342,
+        "change_24h": 0.0103,
+        "volume_value": 570010.26
       }
     ],
     "AVAXUSD": [
@@ -3482,12 +3482,6 @@
     ],
     "NEARUSD": [
       {
-        "ts": 1794494425.921756,
-        "price": 3.4057,
-        "change_24h": -0.0898,
-        "volume_value": 585475.36
-      },
-      {
         "ts": 1794519858.234363,
         "price": 3.4323,
         "change_24h": -0.0663,
@@ -3768,6 +3762,12 @@
         "price": 2.3415,
         "change_24h": 0.0542,
         "volume_value": 578809.97
+      },
+      {
+        "ts": 1798645637.076184,
+        "price": 2.4185,
+        "change_24h": 0.091,
+        "volume_value": 767521.97
       }
     ],
     "ARBUSD": [
@@ -13053,9 +13053,9 @@
   },
   "alerted": {
     "NEARUSD": {
-      "last_score": 52.2,
-      "last_ts": 1796320333.501803,
-      "last_risk": "green"
+      "last_score": 51.0,
+      "last_ts": 1798645640.145163,
+      "last_risk": "yellow"
     },
     "ONDOUSD": {
       "last_score": 57.1,
@@ -13369,6 +13369,32 @@
         "return_pct": -2.0,
         "hit": false
       },
+      "result_7d": null
+    },
+    {
+      "id": 529,
+      "instrument": "NEARUSD",
+      "ts": 1798645640.145163,
+      "score": 51.0,
+      "risk": "yellow",
+      "why": "Momentum 65.6/100 (24h +9.1%), n\u00f5rk kinnitus k\u00fc\u00fcnaldelt - hind t\u00f5usuteel (R\u00b2=0.31), aga veel ebakindel. alpha +7.8pp \u00fcle BTC-turu (+1.3%) - reaalne oma j\u00f5ud, mitte lihtsalt BTC laine Likviidsus: low (maht $767,522). raamat tasakaalus (imbalance -0.28, spread 0.09%). hype kinnitatud veebist: CoinGecko kogukonna h\u00e4\u00e4letus: 97% positiivne / 3% negatiivne, turu positsioon #24. Mudel (treenitud 528 tulemuse pealt, praegu 65% kaaluga l\u00f5ppskooris) hindab tabamise t\u00f5en\u00e4osuseks 30%.",
+      "price_at_call": 2.4185,
+      "features": {
+        "bias": 1.0,
+        "momentum": 0.6559999999999999,
+        "trend_bonus": 0.4642857142857143,
+        "liquidity": 0.0,
+        "is_meme": 0.0,
+        "volatility": 0.30333333333333334,
+        "hype_bonus": 0.7,
+        "alpha": 0.7116,
+        "book_imbalance": 0.359,
+        "market_fng": 0.1,
+        "onchain_activity": 0.5
+      },
+      "exploration": false,
+      "traded": false,
+      "result_24h": null,
       "result_7d": null
     }
   ],
@@ -30879,13 +30905,6 @@
   ],
   "run_log": [
     {
-      "ts": 1793185185.071649,
-      "n_candidates": 2,
-      "n_alerts": 1,
-      "followups_resolved": [],
-      "threshold_adjustments": []
-    },
-    {
       "ts": 1793207198.543094,
       "n_candidates": 0,
       "n_alerts": 0,
@@ -32662,9 +32681,16 @@
       "n_alerts": 0,
       "followups_resolved": [],
       "threshold_adjustments": []
+    },
+    {
+      "ts": 1798645640.145163,
+      "n_candidates": 1,
+      "n_alerts": 1,
+      "followups_resolved": [],
+      "threshold_adjustments": []
     }
   ],
-  "next_id": 529,
+  "next_id": 530,
   "adjustment_checkpoint": 525,
   "model": {
     "weights": {
@@ -34314,10 +34340,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1788413728.835087,
-        "balance": 984.9
-      },
       {
         "ts": 1788432217.449181,
         "balance": 984.9
@@ -36313,6 +36335,10 @@
       {
         "ts": 1798616291.920614,
         "balance": 984.9
+      },
+      {
+        "ts": 1798645640.14512,
+        "balance": 984.9
       }
     ],
     "mode": "paper"
@@ -36566,10 +36592,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1788413728.835111,
-        "balance": 294.88
-      },
       {
         "ts": 1788432217.449201,
         "balance": 294.88
@@ -38565,6 +38587,10 @@
       {
         "ts": 1798616291.920638,
         "balance": 294.88
+      },
+      {
+        "ts": 1798645640.145142,
+        "balance": 294.88
       }
     ],
     "next_id": 19
@@ -38823,10 +38849,6 @@
       }
     ],
     "balance_history": [
-      {
-        "ts": 1788413728.83512,
-        "balance": 290.47
-      },
       {
         "ts": 1788432217.44921,
         "balance": 290.47
@@ -40822,6 +40844,10 @@
       {
         "ts": 1798616291.920646,
         "balance": 290.47
+      },
+      {
+        "ts": 1798645640.14515,
+        "balance": 290.47
       }
     ],
     "next_id": 20
@@ -40832,10 +40858,6 @@
     "open_positions": [],
     "closed_trades": [],
     "balance_history": [
-      {
-        "ts": 1788413728.835129,
-        "balance": 200.0
-      },
       {
         "ts": 1788432217.449219,
         "balance": 200.0
@@ -42830,6 +42852,10 @@
       },
       {
         "ts": 1798616291.920654,
+        "balance": 200.0
+      },
+      {
+        "ts": 1798645640.145158,
         "balance": 200.0
       }
     ],
